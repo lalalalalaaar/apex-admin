@@ -8,6 +8,28 @@ A free staff panel for FiveM servers running **Qbox** or **QBCore**. One menu fo
 - 6 languages: English, Deutsch, Français, Español, Português (BR), Türkçe
 - Same keys and commands as ps-adminmenu, so staff do not have to relearn anything
 
+![Players](images/01-players.png)
+
+| | |
+|---|---|
+| ![Player actions](images/02-player-actions.png) | ![Self](images/06-self.png) |
+| ![Player lookup](images/13-player-lookup.png) | ![Server](images/17-server.png) |
+
+<details>
+<summary>More screenshots</summary>
+
+| | |
+|---|---|
+| ![Inventory](images/03-inventory.png) | ![Ban](images/04-ban.png) |
+| ![Give car](images/05-give-car.png) | ![Vehicles](images/07-vehicles.png) |
+| ![Items](images/08-items.png) | ![Weapons](images/09-weapons.png) |
+| ![Peds](images/10-peds.png) | ![Reports](images/11-reports.png) |
+| ![Staff chat](images/12-staff-chat.png) | ![Bans](images/14-bans.png) |
+| ![Logs](images/15-logs.png) | ![Staff stats](images/16-staff-stats.png) |
+| ![Stash owners](images/18-stash-owners.png) | ![Trunk and glovebox](images/19-trunk-glovebox.png) |
+
+</details>
+
 ## Features
 
 **Players**
